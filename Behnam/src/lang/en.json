@@ -1,0 +1,35 @@
+{
+  "mainTitle": "MEBAW",
+  "close": "Close",
+  "notFound": "Not Found",
+  "copyright": "Copy Right",
+  "desc": "Where code isn't just writing...\nThis is where code builds power.",
+  "menu": {
+    "title": "Menu",
+    "about": "About",
+    "service": "Service",
+    "booking": "Booking",
+    "portfolio": "Portfolio",
+    "team": "Teams",
+    "blog": "Blog",
+    "expertise": "Expertise"
+  },
+  "home": {
+    "title": "Home",
+    "project": {
+      "title": "Latest Completed Projects",
+      "project2": "Planner\n\nTargeting and analyzing future plans\n\nDeveloped with React Native",
+      "project5": "Panel Manege \n\n Three-level management panel\n\n Developed with React",
+      "project1": "Accordion\n\nPlatform for announcing music events in urban spaces\n\nDeveloped with Nuxt",
+      "project8": "Shayan School\n\nShayan Non-Governmental Schools\n  \n\nDeveloped Next",
+      "project3": "Accordion Panel\n\nManaging and publishing events\n\n  Developed with Vue",
+      "project4": "Carnest \n\n Animal Clinic Platform \n\n Developed with Vue",
+      "project6": "Zard\n\n Artificial Intelligence in Businesses \n\n Developed with Nuxt",
+      "project7": "Pomogrant\n\n Developed with Nuxt",
+      "project9": "CampsMaps \n\n Location Registration and Nature Camps\n\nDeveloped with Nuxt"
+    }
+  },
+  "expertise": {
+    "title": "expertise"
+  }
+}

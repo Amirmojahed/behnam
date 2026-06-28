@@ -1,0 +1,48 @@
+{
+  "version" : "1.2",
+  "profiles" : [ {
+    "id" : "0b350bb1-a1da-4147-b429-2865764d38df",
+    "name" : "Vue-i18n",
+    "keyNamingPattern" : "CAMEL_CASE_PATTERN",
+    "sink" : {
+      "id" : "13b87c28-a6c5-45fa-8f28-a50ea89141c1",
+      "type" : "namespaced",
+      "translationsDirectory" : "$PROJECT_DIR$/../accordion-panel/CKEditor/build/translations",
+      "fileType" : "javascript",
+      "defaultLocale" : "en",
+      "namespaces" : [ "messages" ],
+      "outputFilenameTemplate" : "%locale%.js",
+      "nestingType" : "DISABLED",
+      "placeholderFormatterName" : "ICU"
+    },
+    "sources" : [ {
+      "id" : "549ccfdd-4f7a-4705-90d8-9f33a2c4582e",
+      "type" : "js",
+      "defaultReplacementTemplate" : "$t('%key%', %map%)",
+      "scopeName" : "Project Files",
+      "scopePattern" : "",
+      "recognizedReplacementTemplates" : [ ],
+      "skipDefaultNamespace" : false
+    }, {
+      "id" : "87bb0941-7bb8-4c2d-9a4a-283618a0538f",
+      "type" : "htmlvue",
+      "defaultReplacementTemplate" : "$t('%key%', %map%)",
+      "scopeName" : "Project Files",
+      "scopePattern" : "",
+      "attributeReplacementTemplate" : "",
+      "inlineTagsReplacementTemplate" : "",
+      "recognizedReplacementTemplates" : [ ],
+      "inlineTagNames" : [ ],
+      "translatableAttributeNames" : [ "title", "alt", "placeholder", "label", "aria-label", "v-text", "v-html" ],
+      "skipDefaultNamespace" : false
+    } ]
+  } ],
+  "ignores" : {
+    "valuesInProject" : [ "use strict" ],
+    "valuesInFile" : { },
+    "filesInProject" : [ ],
+    "unignoredFunctionNames" : [ ],
+    "unignoredFunctionArguments" : { },
+    "ignoredArrayKeys" : [ "class", "selector", "template", "middleware", "layout", "el", "component", "type", "name", "id", "key", "sql", "query", "dateFormat", "date", "condition" ]
+  }
+}

@@ -1,0 +1,6 @@
+@use './Inter/index' as font;
+@use './IRANSans/index' as IRANSans;
+
+body {
+  font-family: IRANSans.$font, font.$font;
+}
